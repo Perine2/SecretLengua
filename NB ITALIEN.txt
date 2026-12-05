@@ -2,7 +2,7 @@
 "freeacces": 600,
   "dictation": 140,
   "grammar": 184,
-   "vacabulary": 100,
+   "vocabulary": 100,
   "reading": 432,
   "listening": 432,
   "business": 200,
