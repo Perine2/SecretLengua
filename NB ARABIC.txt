@@ -1,4 +1,4 @@
-{
+ {
 "freeacces": 600,
   "dictation": 130,
   "grammar": 168,
