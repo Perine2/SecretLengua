@@ -1,5 +1,6 @@
  {
 "freeacces": 600,
+"SecretLenguaEntryLevelTest": 600,
   "dictation": 130,
   "grammar": 170,
 "vocabulary": 100,
@@ -9,5 +10,6 @@
   "advanced": 120,
 "Essay": 121,
 "AdvancedGrammar": 101,
- "Advancedvocabulary": 100
+ "Advancedvocabulary": 100,
+ "SecretLenguaExitTest": 600
 }
