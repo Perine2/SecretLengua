@@ -11,5 +11,12 @@
 "Essay": 121,
 "AdvancedGrammar": 101,
  "Advancedvocabulary": 100,
- "SecretLenguaExitTest": 600
+ "SecretLenguaExitTest": 600,
+  "LevelA1 exercises": 116,
+  "LevelA2 exercises": 129,
+  "LevelB1 exercises": 130,
+  "LevelB2 exercises": 200,
+  "LevelC1 exercises": 200,
+  "LevelC2 exercises": 200,
+  "Businesslanguage": 200
 }
