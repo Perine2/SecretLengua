@@ -1,5 +1,5 @@
 {
-"freeacces": 1400,
+"freeacces": 1500,
 "SecretLenguaEntryLevelTest": 6000,
   "dictation": 140,
   "grammar": 184,
