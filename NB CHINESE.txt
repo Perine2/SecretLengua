@@ -1,6 +1,6 @@
  {
 "freeacces": 1400,
-"SecretLenguaEntryLevelTest": 600,
+"SecretLenguaEntryLevelTest": 6000,
   "dictation": 130,
   "grammar": 170,
 "vocabulary": 100,
@@ -11,7 +11,7 @@
 "Essay": 121,
 "AdvancedGrammar": 101,
  "Advancedvocabulary": 100,
- "SecretLenguaExitTest": 600,
+ "SecretLenguaExitTest": 6000,
   "LevelA1 exercises": 116,
   "LevelA2 exercises": 129,
   "LevelB1 exercises": 130,
