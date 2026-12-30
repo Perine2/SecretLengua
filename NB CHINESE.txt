@@ -6,7 +6,7 @@
 "vocabulary": 100,
   "reading": 1169,
   "listening": 1169,
-  "business": 200,
+  "business": 1000,
   "advanced": 120,
 "Essay": 121,
 "AdvancedGrammar": 101,
