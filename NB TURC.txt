@@ -1,5 +1,5 @@
 {
-"freeacces": 1400,
+"freeacces": 1500,
   "dictation": 130,
   "grammar": 170,
 "vocabulary": 100,
